@@ -4,12 +4,14 @@ Jag håller på att jobba på ett quiz spel på webben med olika frågor det bes
 
 Test cases:
 
- Att öppna ett spel:
+Att öppna ett spel:
+
 * **Gå in på: Amilund.se/Project**
 * **välj ett quiz**
 * **Spela**
 
- Färdigställ ett quiz:
+Färdigställ ett quiz:
+
 * **Gå in på: Amilund.se/Project**
 * **välj ett quiz**
 * **Kryssa i på alla frågot**

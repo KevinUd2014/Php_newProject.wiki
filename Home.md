@@ -5,13 +5,13 @@ Jag håller på att jobba på ett quiz spel på webben med olika frågor det bes
 Test cases:
 
 1. Att öppna ett spel:
-**Gå in på: Amilund.se/Project**
-**välj ett quiz**
-**Spela**
+* **Gå in på: Amilund.se/Project**
+* **välj ett quiz**
+* **Spela**
 
 2. Färdigställ ett quiz:
-**Gå in på: Amilund.se/Project**
-**välj ett quiz**
-**Kryssa i på alla frågot**
-**tryck på Submit**
-**se dina rätta och fel svar**
+* **Gå in på: Amilund.se/Project**
+* **välj ett quiz**
+* **Kryssa i på alla frågot**
+* **tryck på Submit**
+* **se dina rätta och fel svar**

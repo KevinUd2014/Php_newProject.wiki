@@ -40,4 +40,15 @@ Testa posta ett quiz utan namn:
 * **Lägg till option via "Add option"**
 * **Skapa quizet via "Create quiz" knappen**
 
-##### felmeddelande ska nu visas
+#### Felmeddelande ska nu visas
+
+Testa att posta utan några frågor:
+
+* **Gå in på: [Amilund.se](http://amilund.se/QuizGameProject/)**
+* **tryck på "Create a quiz"**
+* **Fyll i namn, och description**
+* **tryck på knappen "Add question"**
+* **Fyll i frågans namn**
+* **Skapa quizet via "Create quiz" knappen**
+
+####Felmeddelande ska nu visas

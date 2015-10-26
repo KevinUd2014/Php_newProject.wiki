@@ -17,3 +17,10 @@ Färdigställ ett quiz:
 * **Kryssa i på alla frågot**
 * **tryck på Submit**
 * **se dina rätta och fel svar**
+
+Spela ett random quiz:
+
+* **Gå in på: Amilund.se/QuizGameProject**
+* **tryck på "Create a quiz"**
+* **Fyll i namn, och description**
+* **tryck på knappen **

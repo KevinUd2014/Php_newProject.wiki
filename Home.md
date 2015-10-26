@@ -29,3 +29,15 @@ Spela ett random quiz:
 * **Fyll i frågans namn**
 * **Lägg till option via "Add option"**
 * **Skapa quizet via "Create quiz" knappen**
+
+Testa posta ett quiz utan namn:
+
+* **Gå in på: [Amilund.se](http://amilund.se/QuizGameProject/)**
+* **tryck på "Create a quiz"**
+* **Fyll i description**
+* **tryck på knappen "Add question"**
+* **Fyll i frågans namn**
+* **Lägg till option via "Add option"**
+* **Skapa quizet via "Create quiz" knappen**
+
+##### felmeddelande ska nu visas

@@ -61,7 +61,7 @@ Testa att posta med taggar:
 * **Tryck på "Create a quiz"**
 * **Fyll i namn, och description med taggar i valfri ex. "<h2>"**
 * **Tryck på knappen "Add question"**
-* **Fyll i frågans namn, valfrit med taggar("<h2>")**
+* **Fyll i frågans namn, valfrit med taggar "<h2>"**
 * **Lägg till option via "Add option", valfrit med taggar"<h2>"**
 * **Skapa quizet via "Create quiz" knappen**
 

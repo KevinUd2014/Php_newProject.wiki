@@ -55,6 +55,8 @@ Testa att posta utan några frågor:
 * **Fyll i frågans namn**
 * **Skapa quizet via "Create quiz" knappen**
 
+#### Felmeddelande ska nu visas
+
 Testa att posta med taggar:
 
 * **Gå in på: [Amilund.se](http://amilund.se/QuizGameProject/)**

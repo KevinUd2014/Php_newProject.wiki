@@ -16,6 +16,8 @@ Att öppna ett spel:
 * **välj ett quiz**
 * **Spela**
 
+status: fungerar!
+
 Färdigställ ett quiz:
 
 * **Gå in på: [Amilund.se](http://amilund.se/QuizGameProject/)**
@@ -23,6 +25,8 @@ Färdigställ ett quiz:
 * **Svara på alla frågor**
 * **Tryck på Submit**
 * **Se dina rätta och fel svar**
+
+status: fungerar!
 
 Spela ett random quiz:
 
@@ -33,6 +37,8 @@ Spela ett random quiz:
 * **Fyll i frågans namn**
 * **Lägg till option via "Add option"**
 * **Skapa quizet via "Create quiz" knappen**
+
+status: fungerar!
 
 Testa posta ett quiz utan namn:
 
@@ -46,6 +52,8 @@ Testa posta ett quiz utan namn:
 
 #### Felmeddelande ska nu visas
 
+status: fungerar!
+
 Testa att posta utan några frågor:
 
 * **Gå in på: [Amilund.se](http://amilund.se/QuizGameProject/)**
@@ -56,6 +64,8 @@ Testa att posta utan några frågor:
 * **Skapa quizet via "Create quiz" knappen**
 
 #### Felmeddelande ska nu visas
+
+status: fungerar!
 
 Testa att posta med taggar:
 
@@ -68,6 +78,8 @@ Testa att posta med taggar:
 * **Skapa quizet via "Create quiz" knappen**
 
 ####Felmeddelande ska nu visas att fälten innehåller taggar
+
+status: fungerar!
 
 Resultatet: 
 

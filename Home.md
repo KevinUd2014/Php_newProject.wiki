@@ -4,6 +4,10 @@ Jag håller på att jobba på ett quiz spel på webben med olika frågor det bes
 
 [Min sida](http://amilund.se/QuizGameProject/)
 
+Visionen:
+
+Jag vill skapa ett spel som alla personer i alla åldrar kan spela och dela med sina kompisar, min idé är att göra ett enkelt interface. Där man ser direkt vad man ska börja med i detta fall vill man skapa ett quiz eller bara spela ett färdigt quiz? det ska gå¨snabbt att starta ett quiz och det ska även gå relativt snabbt att skapa ett eget quiz. Jag kommer använda mig av något enkelt sätt att spara alla dessa quiz t.ex. json eller serialize, jag har haft databas i tankarna men då jag jobbat en del tidigare med det i de andra uppgifterna så tänkte jag testa på någon av dessa andra sätt att spara ner data på.
+
 Test cases:
 
 Att öppna ett spel:

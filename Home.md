@@ -8,6 +8,16 @@ Visionen:
 
 Jag vill skapa ett spel som alla personer i alla åldrar kan spela och dela med sina kompisar, min idé är att göra ett enkelt interface. Där man ser direkt vad man ska börja med, i vissa fall vill man kanske skapa ett quiz eller kanske bara spela ett färdigt quiz? Det ska gå snabbt att starta ett quiz och det ska även gå relativt snabbt att skapa ett eget quiz. Jag kommer använda mig av något enkelt sätt att spara alla dessa quiz t.ex. json eller serialize, jag har haft databas i tankarna men då jag jobbat en del tidigare med det i de andra uppgifterna så tänkte jag testa på någon av dessa andra sätt att spara ner data på. Jag vill att det ska vara snabbt att börja spela med andra ord oavsett vem det är som går in på sidan. Jag har också tankarna på att kanske implementera in login systemet vi gjort tidigare så man kan ha ett eget konto med de skapade quizen sen om man kanske vill göra ett private quiz eller liknande så kan man göra det.
 
+Krav:
+
+* man ska kunna öppna och spela ett quiz
+* man ska få se vilka svar som man hade rätt på och vilka svar som var fel
+* man ska kunna skapa ett quiz med egna frågor och svar
+* det ska vara enkelt att starta ett quiz
+* det ska även vara enkelt att skapa ett quiz
+* det skapade quizet ska gå att hitta i listan med quiz
+* man ska kunna starta ett slumpmässigt quiz med en enkel knapp som slumpar bland alla quiz
+
 Test cases:
 
 Att öppna ett spel:

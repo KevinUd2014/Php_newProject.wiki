@@ -56,3 +56,7 @@ Testa att posta utan några frågor:
 * **Skapa quizet via "Create quiz" knappen**
 
 ####Felmeddelande ska nu visas
+
+Resultatet: 
+
+Jag är nu klar med mitt projekt så långt jag kan under den tid som vi har fått tilld det, jag har skapat ett väldigt enkelt interface för mitt quiz där man direkt ser alla quiz som är möjliga men även en knapp som slumpar fram quiz ifrån listan. Man kan även lätt skapa ett eget quiz

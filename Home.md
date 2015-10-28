@@ -2,7 +2,7 @@ Mitt projekt,
 
 Jag håller på att jobba på ett quiz spel på webben med olika frågor det består av ett visst antal förprogrammerade quiz spel och man ska även som användare kunna skapa egan quiz som man senare kan spela eller dela med sin vänner. 
 
-[Min sida](http://amilund.se/QuizGameProject/)
+
 
 Visionen:
 
@@ -22,7 +22,7 @@ Test cases:
 
 Att öppna ett spel:
 
-* **Gå in på: [Amilund.se](http://amilund.se/QuizGameProject/)**
+* **Gå in på: **
 * **välj ett quiz**
 * **Spela**
 
@@ -30,7 +30,7 @@ status: fungerar!
 
 Färdigställ ett quiz:
 
-* **Gå in på: [Amilund.se](http://amilund.se/QuizGameProject/)**
+* **Gå in på: **
 * **Välj ett quiz i listan eller ta "Random quiz"**
 * **Svara på alla frågor**
 * **Tryck på Submit**
@@ -40,7 +40,7 @@ status: fungerar!
 
 Spela ett random quiz:
 
-* **Gå in på: [Amilund.se](http://amilund.se/QuizGameProject/)**
+* **Gå in på: **
 * **Tryck på "Create a quiz"**
 * **Fyll i namn, och description**
 * **Tryck på knappen "Add question"**
@@ -52,7 +52,7 @@ status: fungerar!
 
 Testa posta ett quiz utan namn:
 
-* **Gå in på: [Amilund.se](http://amilund.se/QuizGameProject/)**
+* **Gå in på: **
 * **Tryck på "Create a quiz"**
 * **Fyll i description**
 * **Tryck på knappen "Add question"**

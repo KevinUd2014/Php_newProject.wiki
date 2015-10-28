@@ -22,7 +22,7 @@ Test cases:
 
 Att öppna ett spel:
 
-* **Gå in på: **
+* **Gå in på: [Amilund.se](http://amilund.se/QuizGameProject/)**
 * **välj ett quiz**
 * **Spela**
 
